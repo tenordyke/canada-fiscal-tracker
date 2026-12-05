@@ -3,44 +3,44 @@
   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-monitor.html",
   "edition": {
     "year": 2026,
-    "month": 8,
-    "name": "August 2026: Data tables and charts",
-    "url": "https://open.canada.ca/data/dataset/f5f4327b-2a09-484a-a518-64ca26405386/resource/726daedb-8748-4011-a05f-321ca3d586cc/download/2026-08.zip",
+    "month": 9,
+    "name": "September 2026: Data tables and charts",
+    "url": "https://open.canada.ca/data/dataset/f5f4327b-2a09-484a-a518-64ca26405386/resource/4fe25673-c70c-406d-a8a2-e1c30da6f2e8/download/2026-09.zip",
     "package": "The Fiscal Monitor: 2026",
-    "updated": "2026-11-17T15:09:56.034925"
+    "updated": "2026-12-04T14:10:13.882533"
   },
-  "fetched_at": "2026-12-04T20:05:53+00:00",
+  "fetched_at": "2026-12-05T05:18:23+00:00",
   "units": "CAD millions",
   "summary": {
     "period_labels": {
-      "month_prior": "August 2025",
-      "month_current": "August 2026",
-      "ytd_prior": "April to August 2025-26",
-      "ytd_current": "April to August 2026-27"
+      "month_prior": "September 2025",
+      "month_current": "September 2026",
+      "ytd_prior": "April to September 2025-26",
+      "ytd_current": "April to September 2026-27"
     },
     "revenues": {
-      "month_prior": 37733,
-      "month_current": 40069,
-      "ytd_prior": 201176,
-      "ytd_current": 215537
+      "month_prior": 37051,
+      "month_current": 39079,
+      "ytd_prior": 238226,
+      "ytd_current": 254616
     },
     "program_expenses": {
-      "month_prior": 35870,
-      "month_current": 36983,
-      "ytd_prior": 187163,
-      "ytd_current": 195952
+      "month_prior": 37084,
+      "month_current": 39193,
+      "ytd_prior": 224247,
+      "ytd_current": 235144
     },
     "public_debt_charges": {
-      "month_prior": 4408,
-      "month_current": 5119,
-      "ytd_prior": 23005,
-      "ytd_current": 25099
+      "month_prior": 4575,
+      "month_current": 5053,
+      "ytd_prior": 27580,
+      "ytd_current": 30151
     },
     "budgetary_balance": {
-      "month_prior": -3280,
-      "month_current": -223,
-      "ytd_prior": -11067,
-      "ytd_current": -5364
+      "month_prior": -5023,
+      "month_current": -5137,
+      "ytd_prior": -16091,
+      "ytd_current": -10499
     }
   },
   "spending_by_category": {
@@ -48,57 +48,57 @@
       {
         "section": "Major transfers to persons",
         "label": "Old Age Security program",
-        "ytd_prior": 33788,
-        "ytd_current": 35629,
+        "ytd_prior": 40617,
+        "ytd_current": 42922,
         "is_subtotal": false
       },
       {
         "section": "Major transfers to persons",
         "label": "Employment Insurance benefits",
-        "ytd_prior": 10800,
-        "ytd_current": 11845,
+        "ytd_prior": 13735,
+        "ytd_current": 14189,
         "is_subtotal": false
       },
       {
         "section": "Major transfers to persons",
         "label": "Children's benefits",
-        "ytd_prior": 12133,
-        "ytd_current": 12679,
+        "ytd_prior": 14597,
+        "ytd_current": 15230,
         "is_subtotal": false
       },
       {
         "section": "Major transfers to persons",
         "label": "Total major transfers to persons",
-        "ytd_prior": 56721,
-        "ytd_current": 60153,
+        "ytd_prior": 68949,
+        "ytd_current": 72341,
         "is_subtotal": true
       },
       {
         "section": "Major transfers to provinces, territories and municipalities",
         "label": "Canada Health Transfer",
-        "ytd_prior": 22785,
-        "ytd_current": 23930,
+        "ytd_prior": 27342,
+        "ytd_current": 28715,
         "is_subtotal": false
       },
       {
         "section": "Major transfers to provinces, territories and municipalities",
         "label": "Canada Social Transfer",
-        "ytd_prior": 7257,
-        "ytd_current": 7474,
+        "ytd_prior": 8708,
+        "ytd_current": 8969,
         "is_subtotal": false
       },
       {
         "section": "Major transfers to provinces, territories and municipalities",
         "label": "Equalization",
-        "ytd_prior": 10904,
-        "ytd_current": 11317,
+        "ytd_prior": 13085,
+        "ytd_current": 13580,
         "is_subtotal": false
       },
       {
         "section": "Major transfers to provinces, territories and municipalities",
         "label": "Territorial Formula Financing",
-        "ytd_prior": 2876,
-        "ytd_current": 3062,
+        "ytd_prior": 3249,
+        "ytd_current": 3459,
         "is_subtotal": false
       },
       {
@@ -125,78 +125,78 @@
       {
         "section": "Major transfers to provinces, territories and municipalities",
         "label": "Other fiscal arrangements [3]",
-        "ytd_prior": -3124,
-        "ytd_current": -3459,
+        "ytd_prior": -3784,
+        "ytd_current": -4341,
         "is_subtotal": false
       },
       {
         "section": "Major transfers to provinces, territories and municipalities",
         "label": "Total major transfers to provinces, territories and municipalities",
-        "ytd_prior": 46507,
-        "ytd_current": 46516,
+        "ytd_prior": 54409,
+        "ytd_current": 54574,
         "is_subtotal": true
       },
       {
         "section": "Major transfers to provinces, territories and municipalities",
         "label": "Pollution pricing proceeds returned to Canadians",
-        "ytd_prior": 2551,
-        "ytd_current": 388,
+        "ytd_prior": 2647,
+        "ytd_current": 419,
         "is_subtotal": false
       },
       {
         "section": "Direct program expenses",
-        "label": "Other transfer payments",
-        "ytd_prior": 31917,
-        "ytd_current": 35234,
+        "label": "Other transfer payments [4]",
+        "ytd_prior": 38913,
+        "ytd_current": 43590,
         "is_subtotal": false
       },
       {
         "section": "Direct program expenses",
-        "label": "Operating expenses",
-        "ytd_prior": 49467,
-        "ytd_current": 53661,
+        "label": "Operating expenses [4]",
+        "ytd_prior": 59329,
+        "ytd_current": 64220,
         "is_subtotal": false
       },
       {
         "section": "Direct program expenses",
         "label": "Total direct program expenses",
-        "ytd_prior": 81384,
-        "ytd_current": 88895,
+        "ytd_prior": 98242,
+        "ytd_current": 107810,
         "is_subtotal": true
       },
       {
         "section": "Direct program expenses",
         "label": "Total program expenses, excluding net actuarial losses and gains",
-        "ytd_prior": 187163,
-        "ytd_current": 195952,
+        "ytd_prior": 224247,
+        "ytd_current": 235144,
         "is_subtotal": true
       },
       {
         "section": "Direct program expenses",
         "label": "Public debt charges",
-        "ytd_prior": 23005,
-        "ytd_current": 25099,
+        "ytd_prior": 27580,
+        "ytd_current": 30151,
         "is_subtotal": false
       },
       {
         "section": "Direct program expenses",
         "label": "Total expenses, excluding net actuarial losses and gains",
-        "ytd_prior": 210168,
-        "ytd_current": 221051,
+        "ytd_prior": 251827,
+        "ytd_current": 265295,
         "is_subtotal": true
       },
       {
         "section": "Direct program expenses",
         "label": "Net actuarial losses (gains)",
-        "ytd_prior": 2075,
-        "ytd_current": -150,
+        "ytd_prior": 2490,
+        "ytd_current": -180,
         "is_subtotal": false
       },
       {
         "section": "Direct program expenses",
         "label": "Total expenses",
-        "ytd_prior": 212243,
-        "ytd_current": 220901,
+        "ytd_prior": 254317,
+        "ytd_current": 265115,
         "is_subtotal": true
       }
     ]
@@ -205,121 +205,121 @@
     "line_items": [
       {
         "section": null,
-        "label": "Transfer payments",
-        "ytd_prior": 137696,
-        "ytd_current": 142291,
+        "label": "Transfer payments [2]",
+        "ytd_prior": 164918,
+        "ytd_current": 170924,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Personnel, excluding net actuarial losses and gains",
-        "ytd_prior": 31250,
-        "ytd_current": 30643,
+        "ytd_prior": 37436,
+        "ytd_current": 36624,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Transportation and communications",
-        "ytd_prior": 1024,
-        "ytd_current": 1152,
+        "ytd_prior": 1248,
+        "ytd_current": 1382,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Information",
-        "ytd_prior": 141,
-        "ytd_current": 158,
+        "ytd_prior": 169,
+        "ytd_current": 193,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Professional and special services",
-        "ytd_prior": 6362,
-        "ytd_current": 8383,
+        "ytd_prior": 7626,
+        "ytd_current": 10840,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Rentals",
-        "ytd_prior": 2193,
-        "ytd_current": 2102,
+        "ytd_prior": 2486,
+        "ytd_current": 2455,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Repair and maintenance",
-        "ytd_prior": 1303,
-        "ytd_current": 1470,
+        "ytd_prior": 1622,
+        "ytd_current": 1893,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Utilities, materials and supplies",
-        "ytd_prior": 1115,
-        "ytd_current": 1362,
+        "ytd_prior": 1345,
+        "ytd_current": 1590,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Other subsidies and expenses",
-        "ytd_prior": 3559,
-        "ytd_current": 6041,
+        "ytd_prior": 4449,
+        "ytd_current": 6421,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Amortization of tangible capital assets",
-        "ytd_prior": 2457,
-        "ytd_current": 2294,
+        "ytd_prior": 2873,
+        "ytd_current": 2758,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Net loss on disposal of assets",
-        "ytd_prior": 63,
-        "ytd_current": 56,
+        "ytd_prior": 75,
+        "ytd_current": 64,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Total other expenses",
-        "ytd_prior": 49467,
-        "ytd_current": 53661,
+        "ytd_prior": 59329,
+        "ytd_current": 64220,
         "is_subtotal": true
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Total program expenses, excluding net actuarial losses and gains",
-        "ytd_prior": 187163,
-        "ytd_current": 195952,
+        "ytd_prior": 224247,
+        "ytd_current": 235144,
         "is_subtotal": true
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Public debt charges",
-        "ytd_prior": 23005,
-        "ytd_current": 25099,
+        "ytd_prior": 27580,
+        "ytd_current": 30151,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Total expenses, excluding net actuarial losses and gains",
-        "ytd_prior": 210168,
-        "ytd_current": 221051,
+        "ytd_prior": 251827,
+        "ytd_current": 265295,
         "is_subtotal": true
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Net actuarial losses (gains)",
-        "ytd_prior": 2075,
-        "ytd_current": -150,
+        "ytd_prior": 2490,
+        "ytd_current": -180,
         "is_subtotal": false
       },
       {
-        "section": "Other expenses",
+        "section": null,
         "label": "Total expenses",
-        "ytd_prior": 212243,
-        "ytd_current": 220901,
+        "ytd_prior": 254317,
+        "ytd_current": 265115,
         "is_subtotal": true
       }
     ]
